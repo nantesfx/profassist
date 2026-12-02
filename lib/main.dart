@@ -3,6 +3,8 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'screens/home_screen.dart';
 import 'state/app_state.dart';
 
+// MAIN
+
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await AppState.instance.carregar();
