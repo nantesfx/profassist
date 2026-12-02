@@ -36,7 +36,7 @@ lib/
 
 ## Justificativa
 Tema escolhido com base em pesquisa de campo com profissionais de educação.
-Questionário e planilha de tabulação em `pesquisa/`.
+Questionário, planilha de tabulação e vídeo de demonstração em `pesquisa/`.
 
 ## Integrantes
 - Erick Teixeira
